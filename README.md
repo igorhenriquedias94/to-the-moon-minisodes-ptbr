@@ -9,6 +9,15 @@ A tradução é injetada de forma nativa no arquivo `lang.dat` do jogo — mante
 > **Aviso Legal:** Este repositório **não contém** arquivos, imagens, áudios, executáveis ou textos originais em inglês de *To the Moon*. Ele contém apenas os textos traduzidos em PT-BR (mapeados por hash) e o script instalador. É obrigatório possuir uma cópia legítima do jogo (Steam, GOG ou Humble Bundle). *To the Moon* pertence à **Freebird Games**.
 
 ---
+## Fotos rodando no R36S
+<p align="center">
+      <img width="400" alt="Seleção de idioma Português (Brasil) no R36S"
+      src="https://github.com/user-attachments/assets/9ba5caeb-8b8c-4c6d-b38f-420ae318cbd5" />
+      <img width="400" alt="Diálogo em PT-BR rodando no R36S"
+      src="https://github.com/user-attachments/assets/a0fd6743-50ce-40a4-b99e-da21c7242b8e" />
+    </p>
+
+---
 
 ## Compatibilidade
 
