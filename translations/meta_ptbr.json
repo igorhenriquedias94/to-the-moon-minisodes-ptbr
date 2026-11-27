@@ -1,0 +1,30 @@
+{
+  "lang_name_native": "Português (Brasil)",
+  "scene_save_title": "Em que arquivo gostaria de salvar?",
+  "scene_load_title": "Que arquivo deseja carregar?",
+  "scene_end_commands": [
+    "Sair do Jogo",
+    "Cancelar"
+  ],
+  "menu_bio": {
+    "1": "Agente de travessia de memórias sênior, Corporação Sigmund.",
+    "2": "Especialista técnico, Corporação Sigmund.",
+    "3": "Não gosta de tartarugas.",
+    "4": "Aspirante à campeã em degustação profissional de sorvetes."
+  },
+  "menu_note_text": "Anotação:",
+  "menu_commands1": [
+    "Personagens",
+    "Anotações",
+    "Itens"
+  ],
+  "menu_commands2": [
+    "Salvar",
+    "Carregar",
+    "Sair do Jogo"
+  ],
+  "menu_description": "Descrição:",
+  "menu_note_sep": ":",
+  "window_file_autosave": "Salvo Automaticamente",
+  "window_file_file": "Arquivo "
+}

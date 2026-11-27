@@ -1,0 +1,2837 @@
+[
+  {
+    "id": 0,
+    "hash": "b97f9b637655bab4",
+    "pt": "\\ignr\\e[6]\\nm[ Dr. Logan Boswell ]"
+  },
+  {
+    "id": 1,
+    "hash": "6907874efe1defaf",
+    "pt": "\"Tenha uma boa noite, \\.\\.Eva.\" "
+  },
+  {
+    "id": 2,
+    "hash": "76a15c5b2197c448",
+    "pt": "\"Vou pra casa assim que terminar de limpar isto."
+  },
+  {
+    "id": 3,
+    "hash": "1466b8810297fc08",
+    "pt": "\\.\\.Não suporto ver uma mesa bagunçada.\""
+  },
+  {
+    "id": 4,
+    "hash": "1308473d08c9a9e4",
+    "pt": "\"Você ainda vai ficar?\" "
+  },
+  {
+    "id": 5,
+    "hash": "56dec3dfdcb7d2c6",
+    "pt": "\\ignr\\e[0]\\nm[ Dra. Eva Rosalene ]"
+  },
+  {
+    "id": 6,
+    "hash": "8f84e488061e24d8",
+    "pt": "\"Ah, não, \\.\\.eu também já estou indo pra casa.\""
+  },
+  {
+    "id": 7,
+    "hash": "b6655c16eb802d76",
+    "pt": "\"Ah, \\.\\.bem,\\. dirija com cuidado.\""
+  },
+  {
+    "id": 8,
+    "hash": "be87dae999d8bfb3",
+    "pt": "\"Cara, \\.sei que a Hermann Corp cobre nossa noite "
+  },
+  {
+    "id": 9,
+    "hash": "17cdcaac30eb08eb",
+    "pt": "por contrato e tal, \\.\\.mas ainda fico apreensivo.\""
+  },
+  {
+    "id": 10,
+    "hash": "4de2118c0310b447",
+    "pt": "\"Eles são nossos concorrentes, afinal. . .\" "
+  },
+  {
+    "id": 11,
+    "hash": "e2478bf64b4e3bbe",
+    "pt": "\"É. . . \\.\\.Mas acho que é um dos poucos jeitos "
+  },
+  {
+    "id": 12,
+    "hash": "5264048b8da9609b",
+    "pt": "de conseguir uma folga garantida nesse trabalho.\" "
+  },
+  {
+    "id": 13,
+    "hash": "07bdc5362a4a5b52",
+    "pt": "\"Além disso, \\.vamos fazer o mesmo por eles,"
+  },
+  {
+    "id": 14,
+    "hash": "845490ba95ce2309",
+    "pt": "\\.\\.então é bom que façam um bom trabalho.\""
+  },
+  {
+    "id": 15,
+    "hash": "b35095679dd26cf2",
+    "pt": "\\ignr\\e[8]\\nm[ Dra. Lisa Vazquez ]"
+  },
+  {
+    "id": 16,
+    "hash": "939d6fa65afb1fe3",
+    "pt": "\"O que o Neil está fazendo? \\.\\.Achei que tava com você.\""
+  },
+  {
+    "id": 17,
+    "hash": "7247e4f0f345c2a7",
+    "pt": "\"Ah, \\.\\.ele tá. . . \\.\\.Nem sei o que ele tá aprontando.\" "
+  },
+  {
+    "id": 18,
+    "hash": "dde68b6dfd2de72a",
+    "pt": "\"Como de costume, \\.\\.pelo visto.\""
+  },
+  {
+    "id": 19,
+    "hash": "53f2e36a260b6ef1",
+    "pt": "\"Estou tão aliviada por finalmente termos folga. . . "
+  },
+  {
+    "id": 20,
+    "hash": "f8607a3fd7a28c5e",
+    "pt": "\\.\\.Vai ser ótimo passar um tempo com a família.\""
+  },
+  {
+    "id": 21,
+    "hash": "ca88241e5b16d6cb",
+    "pt": "\"Tenha uma boa noite,\\. Lisa. \\.\\.Você merece.\""
+  },
+  {
+    "id": 22,
+    "hash": "86a524c93aa60d86",
+    "pt": "\"Todos merecem. . . \\.\\.especialmente Willis e Taima.\""
+  },
+  {
+    "id": 23,
+    "hash": "f60836010eb5e93d",
+    "pt": "\"Pra ser sincera,\\. estou preocupada com eles.\""
+  },
+  {
+    "id": 24,
+    "hash": "351a3eb94eb48e45",
+    "pt": "\"É, \\.\\.eles trabalham demais pra idade deles.\""
+  },
+  {
+    "id": 25,
+    "hash": "e3ba7885c0915a73",
+    "pt": "\"Sinceramente, \\.\\.acho que eu não conseguiria "
+  },
+  {
+    "id": 26,
+    "hash": "375a5ed8123b5fd3",
+    "pt": "fazer o deles quando chegar a hora.\""
+  },
+  {
+    "id": 27,
+    "hash": "415c92b56da841df",
+    "pt": "\\ignr\\e[2]\\nm[ Aaron ]"
+  },
+  {
+    "id": 28,
+    "hash": "4aef3f25092a820a",
+    "pt": "\"Cara, \\.\\.nem imagino fazer esse tipo de trabalho.\""
+  },
+  {
+    "id": 29,
+    "hash": "a420e6b2a38b265e",
+    "pt": "\"Vocês não tiveram nenhuma folga desde "
+  },
+  {
+    "id": 30,
+    "hash": "4f360db61b0aa5fb",
+    "pt": "o fim do ano?\""
+  },
+  {
+    "id": 31,
+    "hash": "a22130a5164a5c2e",
+    "pt": "\\ignr\\e[0]\\nm[ Dr. Watts ]"
+  },
+  {
+    "id": 32,
+    "hash": "e88bd3f5088a5994",
+    "pt": "\"Não era 100% do tempo trabalhando, \\.\\.mas "
+  },
+  {
+    "id": 33,
+    "hash": "885ec8087c05dafb",
+    "pt": "a gente ficava sempre de plantão.\""
+  },
+  {
+    "id": 34,
+    "hash": "f4f203199f1bcf1c",
+    "pt": "\"Não dá pra evitar quando o pessoal faz puf.\""
+  },
+  {
+    "id": 35,
+    "hash": "25a7b30acee712b8",
+    "pt": "\"Vocês não ficam estressados pela própria "
+  },
+  {
+    "id": 36,
+    "hash": "e5936328fbe4a302",
+    "pt": "natureza disso tudo?\""
+  },
+  {
+    "id": 37,
+    "hash": "0064219257fe36b0",
+    "pt": "\"Você acaba se acostumando. \\.\\.Uns "
+  },
+  {
+    "id": 38,
+    "hash": "503aacfd5c04677a",
+    "pt": "mais do que outros.\""
+  },
+  {
+    "id": 39,
+    "hash": "cca69f0bf540495f",
+    "pt": "\"Cara, \\.Neil. . . \\.\\.A gente mal chegou, \\.e você"
+  },
+  {
+    "id": 40,
+    "hash": "e95bb714baf34640",
+    "pt": "já deixou a Traci toda irritada.\""
+  },
+  {
+    "id": 41,
+    "hash": "0add221471e2083e",
+    "pt": "\"Risco ocupacional. \\.\\.Fazer o quê.\" "
+  },
+  {
+    "id": 42,
+    "hash": "989db7f5da751314",
+    "pt": "\"É, \\.um lugar perigoso. \\.\\.Nem quero imaginar"
+  },
+  {
+    "id": 43,
+    "hash": "3b93511c60abe91a",
+    "pt": "o que você faria com um esfregão.\""
+  },
+  {
+    "id": 44,
+    "hash": "fea6924bdf2de1a6",
+    "pt": "\"Nosso seguro me proíbe de encostar em um.\""
+  },
+  {
+    "id": 45,
+    "hash": "f379062e7bb3c55d",
+    "pt": "\\ignr\\e[5]\\nm[ Jamie ]"
+  },
+  {
+    "id": 46,
+    "hash": "19a9d82be24c2c4c",
+    "pt": "\"Então elas são tipo, \\.\\.decoração. . . ?\""
+  },
+  {
+    "id": 47,
+    "hash": "5a81cc0d2fba2226",
+    "pt": "\"Não sei, \\.cara. \\.\\.Não sei mesmo.\""
+  },
+  {
+    "id": 48,
+    "hash": "b4d45188ef633f1d",
+    "pt": "\"Cara, \\.\\.o que tem na caixa??\""
+  },
+  {
+    "id": 49,
+    "hash": "7a9379ff093e9152",
+    "pt": "\"Bom, \\.\\.na verdade a gente não sabe.\" "
+  },
+  {
+    "id": 50,
+    "hash": "06fd739b3d2534e8",
+    "pt": "\"Quê?\" "
+  },
+  {
+    "id": 51,
+    "hash": "d2c7d6e52c7473c1",
+    "pt": "\"É. . . \\.\\.Pensando bem, \\.essas mesmas caixas"
+  },
+  {
+    "id": 52,
+    "hash": "f4d6bea6c8061b6f",
+    "pt": "já estavam aqui no ano passado também.\""
+  },
+  {
+    "id": 53,
+    "hash": "1d1b6da01c1f84f7",
+    "pt": "\"Bom, \\.a gente pode abrir?\" "
+  },
+  {
+    "id": 54,
+    "hash": "9565c9206d793fbd",
+    "pt": "\"Não, \\.eu não sei de quem são.\" "
+  },
+  {
+    "id": 55,
+    "hash": "227668655a79f41e",
+    "pt": "\"Então elas só. . . \\.\\.ficam aí?\" "
+  },
+  {
+    "id": 56,
+    "hash": "8414e524f256eb71",
+    "pt": "\"Aham. \\.\\.É o que elas fazem.\""
+  },
+  {
+    "id": 57,
+    "hash": "58e914b8de99a0a7",
+    "pt": "\". . . Não entendi.\" "
+  },
+  {
+    "id": 58,
+    "hash": "e0ea14be18ee50ce",
+    "pt": "\"Nem eu.\""
+  },
+  {
+    "id": 59,
+    "hash": "15163e3050862fab",
+    "pt": "\\ignr\\e[6]\\nm[ Traci ]"
+  },
+  {
+    "id": 60,
+    "hash": "2bbc9e26fc7fd987",
+    "pt": "\"Calma, calma, \\.querida.\""
+  },
+  {
+    "id": 61,
+    "hash": "2aff1e62a321f406",
+    "pt": "\\ignr\\e[22]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 62,
+    "hash": "1b149b26d23dd502",
+    "pt": "\"Na verdade nem foi \\itão\\i ruim assim.\""
+  },
+  {
+    "id": 63,
+    "hash": "cbf69f28d0a77b6a",
+    "pt": "\"Como é que é?\""
+  },
+  {
+    "id": 64,
+    "hash": "59cc2e520a755e0e",
+    "pt": "\"Por que ele ainda tá aqui?!\" "
+  },
+  {
+    "id": 65,
+    "hash": "3fc607dfcd6e9ced",
+    "pt": "\"Xô, \\.xô!\" "
+  },
+  {
+    "id": 66,
+    "hash": "e5a16da43dde2f9f",
+    "pt": "\"A gente já vai arrumar e servir o jantar."
+  },
+  {
+    "id": 67,
+    "hash": "74352f60851971a1",
+    "pt": "\\.\\.Vai ficar quietinho lá e aquecer o maxilar.\""
+  },
+  {
+    "id": 68,
+    "hash": "540964eba6c06f31",
+    "pt": "\"Como tá a toalha, \\.querida?\""
+  },
+  {
+    "id": 69,
+    "hash": "22fac79dce4115e9",
+    "pt": "\"Tá ajudando, \\.\\.obrigada.\""
+  },
+  {
+    "id": 70,
+    "hash": "dde6d8fc3692592f",
+    "pt": "\"Qual é o seu problema? \\.\\.Ninguém"
+  },
+  {
+    "id": 71,
+    "hash": "69e4094adb08ba99",
+    "pt": "vai acertar a minha irmã assim.\""
+  },
+  {
+    "id": 72,
+    "hash": "d69e0bf4b307183d",
+    "pt": "\\ignr\\e[24]\\nm[ Dr. Watts ]"
+  },
+  {
+    "id": 73,
+    "hash": "fb61ba89c9cddb91",
+    "pt": "\"Nossa, \\.foi um acidente, \\.tá bom?\" "
+  },
+  {
+    "id": 74,
+    "hash": "bb88df5be76b78ca",
+    "pt": "\"A sua cara foi um acidente!\" "
+  },
+  {
+    "id": 75,
+    "hash": "8cacc629c3e52f71",
+    "pt": "\"Você sai andando pelo escritório "
+  },
+  {
+    "id": 76,
+    "hash": "2861ae7b3ec262f5",
+    "pt": "girando uma vassoura o dia todo??\""
+  },
+  {
+    "id": 77,
+    "hash": "1f5328aaed6e4915",
+    "pt": "\"Olha, \\.\\.eu tava no modo fera e ela "
+  },
+  {
+    "id": 78,
+    "hash": "a3fe2c8161a0ffa1",
+    "pt": "surgiu do nada no meu território.\""
+  },
+  {
+    "id": 79,
+    "hash": "4ff7529017f68fdf",
+    "pt": "\"Não tenho culpa se nasci com reflexos "
+  },
+  {
+    "id": 80,
+    "hash": "dc4ee086c752ed76",
+    "pt": "tão absurdamente rápidos.\""
+  },
+  {
+    "id": 81,
+    "hash": "bd80e004e4da6222",
+    "pt": "\"Afinal, por que vocês vieram pra cá?\""
+  },
+  {
+    "id": 82,
+    "hash": "86ef347bf6baa4a7",
+    "pt": "\"Olha só quem fala! \\.\\.Ficar sozinho no "
+  },
+  {
+    "id": 83,
+    "hash": "b85cbb393524cc52",
+    "pt": "escritório na folga de feriado; \\.quem faz isso?!\" "
+  },
+  {
+    "id": 84,
+    "hash": "4686e035dc91f9d3",
+    "pt": "\"Foi ideia dela.\" "
+  },
+  {
+    "id": 85,
+    "hash": "528ae72ed284dc34",
+    "pt": "\"Com certeza foi! \\.\\.Não vou deixar parceiro da minha"
+  },
+  {
+    "id": 86,
+    "hash": "ce46d406b297a9b3",
+    "pt": "irmã ficar emburrado sozinho numa noite dessas.\""
+  },
+  {
+    "id": 87,
+    "hash": "5736ce2e5828c700",
+    "pt": "\"Eu não tava embur--"
+  },
+  {
+    "id": 88,
+    "hash": "2f2963d1047a21c2",
+    "pt": "\"Cala essa boca e escuta.\" "
+  },
+  {
+    "id": 89,
+    "hash": "cf60dfa0b6a57921",
+    "pt": "\"A Eva chamou uns velhos amigos, \\.\\.e vamos "
+  },
+  {
+    "id": 90,
+    "hash": "92ae3bc9acbb9c54",
+    "pt": "todos ter um belo jantar juntos.\""
+  },
+  {
+    "id": 91,
+    "hash": "97017f5bbebb3071",
+    "pt": "\"E você vai aproveitar cada segundo.\""
+  },
+  {
+    "id": 92,
+    "hash": "408d71b55c80b00e",
+    "pt": "\"Nossa, \\.\\.você me lembra alguém que eu conheço.\""
+  },
+  {
+    "id": 93,
+    "hash": "cba1415303911790",
+    "pt": "\"Ei--\\w[10]"
+  },
+  {
+    "id": 94,
+    "hash": "ba8ce7a445c27305",
+    "pt": "\"Não fala comigo.\""
+  },
+  {
+    "id": 95,
+    "hash": "d1f38584f6860f4c",
+    "pt": "\"Ei, \\.\\.desculpa pela sua cara.\""
+  },
+  {
+    "id": 96,
+    "hash": "4b2cd9b6cfb24aa9",
+    "pt": "\"Foi o lado macio da vassoura, \\.nossa.\""
+  },
+  {
+    "id": 97,
+    "hash": "bff47f9d820b9244",
+    "pt": "\"Pensando bem, \\.\\.eu devia era estar te"
+  },
+  {
+    "id": 98,
+    "hash": "39a707f69fdbd8d9",
+    "pt": "cobrando por uma massagem facial.\""
+  },
+  {
+    "id": 99,
+    "hash": "4d883504b833c03a",
+    "pt": "\"Sai daqui.\""
+  },
+  {
+    "id": 100,
+    "hash": "91febd6a652812e3",
+    "pt": "\"Posso abrir a caixa, \\.pai?\\.\\. Posso??\""
+  },
+  {
+    "id": 101,
+    "hash": "fc5e7a1818b44799",
+    "pt": "\"Pergunta pra Tia Eva; \\.\\.não é nossa.\""
+  },
+  {
+    "id": 102,
+    "hash": "e237e6eec5ef130b",
+    "pt": "\\ignr\\e[51]\\nm[ Dr. Eddie Doyle ]"
+  },
+  {
+    "id": 103,
+    "hash": "2ae8524f13bc56e5",
+    "pt": "\"Oi, Eva!\" "
+  },
+  {
+    "id": 104,
+    "hash": "c14fbc192e1f16e6",
+    "pt": "\"Oi, Eddie. \\.\\.Como--"
+  },
+  {
+    "id": 105,
+    "hash": "d91da749cab3e94e",
+    "pt": "\"Ahnãonãonãopooorta!\" "
+  },
+  {
+    "id": 106,
+    "hash": "0808b7ca42300ee9",
+    "pt": "\"Ops, \\.\\.foi mal.\""
+  },
+  {
+    "id": 107,
+    "hash": "c17ddae70afb8adf",
+    "pt": "\"Ah, deixa, \\.\\.não foi nada.\" "
+  },
+  {
+    "id": 108,
+    "hash": "953ee19f325c5823",
+    "pt": "\\ignr\\e[4]\\nm[ Dr. Robert Lin ]"
+  },
+  {
+    "id": 109,
+    "hash": "a139c55c12ea7ad6",
+    "pt": "\"Poxa, Roxie, \\.\\.eu disse só um minuto!!\""
+  },
+  {
+    "id": 110,
+    "hash": "4e896c1d98ecc5ec",
+    "pt": "\\ignr\\e[5]\\nm[ Dra. Roxanne Winters ]"
+  },
+  {
+    "id": 111,
+    "hash": "52a80ca65fb952ae",
+    "pt": "\"NÃO FUI EU!!\" "
+  },
+  {
+    "id": 112,
+    "hash": "7e75936896e45c8d",
+    "pt": "\"Você tá bem, \\.Roxie?\" "
+  },
+  {
+    "id": 113,
+    "hash": "26f287f205f688f5",
+    "pt": "\"Ah,\\. oiê, Eva!\" "
+  },
+  {
+    "id": 114,
+    "hash": "2e75f5a91a5b8f3d",
+    "pt": "\"Aham, \\.só tô esperando o Rob! \\.\\.O carro dele tá "
+  },
+  {
+    "id": 115,
+    "hash": "cefa954b0f257f65",
+    "pt": "na oficina, \\.\\.então vamos de carona.\" "
+  },
+  {
+    "id": 116,
+    "hash": "fb10931d7c348baf",
+    "pt": "\"EIII ROB, \\.\\.JÁ TÁ PRONTO??\""
+  },
+  {
+    "id": 117,
+    "hash": "997bc54a2d0e9477",
+    "pt": "\"SÓ UM MINUTO!\" "
+  },
+  {
+    "id": 118,
+    "hash": "c800de8d67420969",
+    "pt": "\"Enfim,\\.\\. o que cê tá fazendo?\" "
+  },
+  {
+    "id": 119,
+    "hash": "94ccdff5fe1b728c",
+    "pt": "\"Hã,\\.\\. nada demais, \\.\\.só indo pra casa "
+  },
+  {
+    "id": 120,
+    "hash": "219d131ad3508118",
+    "pt": "jantar com a família da minha irmã.\" "
+  },
+  {
+    "id": 121,
+    "hash": "29f8678f8103a536",
+    "pt": "\"Nós sempre temos nossa ceia de Natal "
+  },
+  {
+    "id": 122,
+    "hash": "78f8a001aa897683",
+    "pt": "juntos, \\.e eles estão esperando.\" "
+  },
+  {
+    "id": 123,
+    "hash": "21d67fbed665e448",
+    "pt": "\"Uau, \\.que gentileza. . .\\| O peru com certeza "
+  },
+  {
+    "id": 124,
+    "hash": "39f48c24d62036b3",
+    "pt": "não teria sobrado se fosse comigo!\""
+  },
+  {
+    "id": 125,
+    "hash": "bf805ea9b9af061e",
+    "pt": "\"Imagino.\" "
+  },
+  {
+    "id": 126,
+    "hash": "f20acbf1223e8b2b",
+    "pt": "\"Tem algum plano pra hoje à noite?\" "
+  },
+  {
+    "id": 127,
+    "hash": "cb10054ff394da70",
+    "pt": "\"Bem, \\.\\.vou encontrar um pessoal mais tarde. . .\" "
+  },
+  {
+    "id": 128,
+    "hash": "e6b49abced64b12d",
+    "pt": "\". . . Mas primeiro tenho um encontro com o "
+  },
+  {
+    "id": 129,
+    "hash": "7da433c8a24b8723",
+    "pt": "bom e velho sofá e sorvete!\""
+  },
+  {
+    "id": 130,
+    "hash": "25dd642747a02e2f",
+    "pt": "\"Vou pegar um balde inteiro e cavucaaar, "
+  },
+  {
+    "id": 131,
+    "hash": "4801726edb81b073",
+    "pt": "\\.\\.e aí vou mandar de colheeer~!\""
+  },
+  {
+    "id": 132,
+    "hash": "6c369918a59f72a4",
+    "pt": "\"Parece um ótimo programa.\""
+  },
+  {
+    "id": 133,
+    "hash": "9a324d973ef57747",
+    "pt": "\"Aham, aham!\""
+  },
+  {
+    "id": 134,
+    "hash": "6ddab4bc3fc2ebf7",
+    "pt": "\"JÁ TÁ PRONTO AGORA??\""
+  },
+  {
+    "id": 135,
+    "hash": "f0637db9bdf17e3a",
+    "pt": "\\p[0]Ir para. . . "
+  },
+  {
+    "id": 136,
+    "hash": "1cff02b9cde94631",
+    "pt": "Sala de Estar"
+  },
+  {
+    "id": 137,
+    "hash": "274fa8ad19c46dc6",
+    "pt": "Sala de Reuniões"
+  },
+  {
+    "id": 138,
+    "hash": "4c97a9ef95cd02d2",
+    "pt": "Recepção"
+  },
+  {
+    "id": 139,
+    "hash": "b6ae596508035de3",
+    "pt": "\\ignr\\e[0]"
+  },
+  {
+    "id": 140,
+    "hash": "2ee0974807c5abf0",
+    "pt": "Escritório de:\\i"
+  },
+  {
+    "id": 141,
+    "hash": "1cb3f7c0b42a0985",
+    "pt": "Dra. Eva Rosalene\\i"
+  },
+  {
+    "id": 142,
+    "hash": "dc944c00e51d0267",
+    "pt": "Dr. Robert Lin\\i"
+  },
+  {
+    "id": 143,
+    "hash": "13f35373f1d02d72",
+    "pt": "Dra. Roxanne Winters\\i"
+  },
+  {
+    "id": 144,
+    "hash": "231b635b0e487178",
+    "pt": "Dr. Neil Watts\\i"
+  },
+  {
+    "id": 145,
+    "hash": "0b8ea3b2b2c0d93f",
+    "pt": "Dr. Willis McMillan\\i"
+  },
+  {
+    "id": 146,
+    "hash": "755820c030bd97c8",
+    "pt": "Dra. Taima McMillan\\i"
+  },
+  {
+    "id": 147,
+    "hash": "d93350b9a03e8c53",
+    "pt": "Dr. Eddie Doyle\\i"
+  },
+  {
+    "id": 148,
+    "hash": "32ec1dc75c3d9386",
+    "pt": "Dr. Eddy Doyle\\i"
+  },
+  {
+    "id": 149,
+    "hash": "cd82f286fffa2bc9",
+    "pt": "\\iDr. Banheiro\\i"
+  },
+  {
+    "id": 150,
+    "hash": "f2cee6c2fd02e3f5",
+    "pt": "Dra. Lisa Vazquez\\i"
+  },
+  {
+    "id": 151,
+    "hash": "6237e3854fe915f6",
+    "pt": "\\ignr\\e[41]\\nm[ Dra. Roxanne Winters ]"
+  },
+  {
+    "id": 152,
+    "hash": "b3c28cbe2033b422",
+    "pt": "\"QUASE PRONTA!!\""
+  },
+  {
+    "id": 153,
+    "hash": "7bc6cecf1568cfbd",
+    "pt": "\\ignr\\e[50]\\nm[ Dr. Robert Lin ]"
+  },
+  {
+    "id": 154,
+    "hash": "3655685c714f4f53",
+    "pt": "\"JÁ TÁ PRONTA?\" "
+  },
+  {
+    "id": 155,
+    "hash": "52543125edae362b",
+    "pt": "\"QUASE!!\""
+  },
+  {
+    "id": 156,
+    "hash": "2691789782fd6f93",
+    "pt": "\"Como está a situação lá fora?\" "
+  },
+  {
+    "id": 157,
+    "hash": "26ea4364ac303630",
+    "pt": "\"Tudo livre; \\.provavelmente por causa do frio.\""
+  },
+  {
+    "id": 158,
+    "hash": "a31ca823d6e2385f",
+    "pt": "\"Que bom, \\.\\.já estava na hora.\" "
+  },
+  {
+    "id": 159,
+    "hash": "8ff93afcafce05c8",
+    "pt": "\"Eu acabei de ficar pronto, \\.mas agora a Dra. "
+  },
+  {
+    "id": 160,
+    "hash": "e974f5d6b844528e",
+    "pt": "Winters esqueceu as coisas dela.\" "
+  },
+  {
+    "id": 161,
+    "hash": "2cd8e2787f47ee5b",
+    "pt": "\"Ei, \\.\\.pode apertar o botão do elevador pra mim?\""
+  },
+  {
+    "id": 162,
+    "hash": "be7077eea0c38d15",
+    "pt": "\"Por quê? \\.\\.Achei que você já tinha apertado.\""
+  },
+  {
+    "id": 163,
+    "hash": "3abbab45f1635960",
+    "pt": "\"Sim, \\.\\.mas parece que ele chega na hora quase"
+  },
+  {
+    "id": 164,
+    "hash": "a5f0c83bb8588ce9",
+    "pt": " toda vez que você aperta.\" "
+  },
+  {
+    "id": 165,
+    "hash": "b2a98c1cfea3809e",
+    "pt": "\"Que bobagem. . .\\.\\. É só sorte.\" "
+  },
+  {
+    "id": 166,
+    "hash": "7c7e34abfac2fd12",
+    "pt": "\"Ah, vamos lá, \\.\\.tenta aí.\""
+  },
+  {
+    "id": 167,
+    "hash": "d5c055a95123dce7",
+    "pt": "\"Mas o qu--"
+  },
+  {
+    "id": 168,
+    "hash": "5a85bbea91e010fe",
+    "pt": "\"Valeu!\" "
+  },
+  {
+    "id": 169,
+    "hash": "062163c80046f3fc",
+    "pt": "\\ignr\\e[7]\\nm[ Dr. Neil Watts ]\\t1"
+  },
+  {
+    "id": 170,
+    "hash": "f05dc375275ff6e2",
+    "pt": "\". . . Vamos lá, \\.\\.na trigésima vez vai. . .\""
+  },
+  {
+    "id": 171,
+    "hash": "0191baa59fa14d46",
+    "pt": "\\ignr\\e[7]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 172,
+    "hash": "21a5a9790378b3d7",
+    "pt": "\"E. . . \\.\\.a hora da verdade.\" "
+  },
+  {
+    "id": 173,
+    "hash": "d703777ab78f8e83",
+    "pt": "\\ignr\\e[17]\\nm[ Sistema ]\\t2"
+  },
+  {
+    "id": 174,
+    "hash": "066a7a36e53f7a7e",
+    "pt": "Anomalia de circuito detectada."
+  },
+  {
+    "id": 175,
+    "hash": "fdb30240b0803874",
+    "pt": "\\.\\.Energia principal desconectada."
+  },
+  {
+    "id": 176,
+    "hash": "c738e923e8fa2c9e",
+    "pt": "\"Que #&!($ @$& $#!% é essa?\""
+  },
+  {
+    "id": 177,
+    "hash": "91bccb1bd33ab3ba",
+    "pt": "( Como é que isso sequer. . . )"
+  },
+  {
+    "id": 178,
+    "hash": "dcb83e3dade008b8",
+    "pt": "( . . . Melhor eu descer até o porão e religar "
+  },
+  {
+    "id": 179,
+    "hash": "7a0830f2576c4710",
+    "pt": "o disjuntor antes que alguém veja. )"
+  },
+  {
+    "id": 180,
+    "hash": "bb13a52874442187",
+    "pt": "\\ignr\\e[16]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 181,
+    "hash": "74204d478899489e",
+    "pt": "( Pelo menos o elevador tá na energia auxiliar. . .\\.\\."
+  },
+  {
+    "id": 182,
+    "hash": "b5b3d7d3176ed0f9",
+    "pt": ". . . Dá pra chegar ao porão pela recepção. )"
+  },
+  {
+    "id": 183,
+    "hash": "79c5155a36c7a615",
+    "pt": "\\ignr\\e[8]\\t2"
+  },
+  {
+    "id": 184,
+    "hash": "687410d5f447cd94",
+    "pt": "Garrafas de ketchup caseiro.\\t1"
+  },
+  {
+    "id": 185,
+    "hash": "476e64c82c34eb0a",
+    "pt": "\\ignr\\e[0]\\nm[ Dr. Watts ]\\t1"
+  },
+  {
+    "id": 186,
+    "hash": "2c33dd0f6c719257",
+    "pt": "\"Huuum.\""
+  },
+  {
+    "id": 187,
+    "hash": "eca85cb6a7b51b10",
+    "pt": "\\ignr\\e[0]\\nm[ Dra. Rosalene ]\\t1"
+  },
+  {
+    "id": 188,
+    "hash": "73e3966bf9dbf032",
+    "pt": "( . . . Achei que ele estava brincando. )"
+  },
+  {
+    "id": 189,
+    "hash": "cf4f19739302164d",
+    "pt": "\\ignr\\e[5]\\nm[ Dra. Rosalene ]\\t1"
+  },
+  {
+    "id": 190,
+    "hash": "b30365b740bc19ef",
+    "pt": "\"Eee. . . \\.é, \\.lá está ele.\""
+  },
+  {
+    "id": 191,
+    "hash": "2256af51e51b77da",
+    "pt": "\\ignr\\e[3]\\nm[ Traci ]\\t2"
+  },
+  {
+    "id": 192,
+    "hash": "7a68760713dfd0f1",
+    "pt": "\"Ele vai ficar aí completamente sozinho? \\.\\."
+  },
+  {
+    "id": 193,
+    "hash": "8f42ca9d727fc3e3",
+    "pt": "Mas isso não é tipo o Natal pra vocês?\""
+  },
+  {
+    "id": 194,
+    "hash": "eb77ee3a47295156",
+    "pt": "\"Pois é,\\.\\. não faço ideia do que ele tá tramando.\""
+  },
+  {
+    "id": 195,
+    "hash": "14ac27dba57bf8df",
+    "pt": "\"Querida, \\.\\.você devia chamar ele pro jantar.\""
+  },
+  {
+    "id": 196,
+    "hash": "45d720f54ea886e5",
+    "pt": "\"Quê?\\.\\. Não seja absurda.\""
+  },
+  {
+    "id": 197,
+    "hash": "62f28de2b464cec5",
+    "pt": "\"Você tá pensando demais nisso, \\.bobinha.\""
+  },
+  {
+    "id": 198,
+    "hash": "0ca82bc9e964d8b0",
+    "pt": "\"Não tô falando de nada demais. \\.\\.Só por"
+  },
+  {
+    "id": 199,
+    "hash": "9fa7d8753b762256",
+    "pt": "coleguismo de trabalho, \\.sabe?\""
+  },
+  {
+    "id": 200,
+    "hash": "19e5e918ae6a9e74",
+    "pt": "\"Eu conheço a peça. \\.\\.Ele não é de ir nessas.\""
+  },
+  {
+    "id": 201,
+    "hash": "576deced3190fc65",
+    "pt": "\"Enfim, \\.pode ir adiantando os pratos, \\.tá?"
+  },
+  {
+    "id": 202,
+    "hash": "03bf30f38ece73a4",
+    "pt": "\\.. . . Chego aí num instante.\""
+  },
+  {
+    "id": 203,
+    "hash": "6773077b936b451e",
+    "pt": "\"Tá booom, querida, \\.\\.até já então!\""
+  },
+  {
+    "id": 204,
+    "hash": "c6a6268743d6d688",
+    "pt": "\"Eva? \\.O que foi isso?\" "
+  },
+  {
+    "id": 205,
+    "hash": "3a6eddf78412eeaa",
+    "pt": "\"Você tá bem, \\.querida. . . ?\" "
+  },
+  {
+    "id": 206,
+    "hash": "f2f1a3727c09ead0",
+    "pt": "\". . . Você tá aí, \\.\\.Eva?\"\\w[30]"
+  },
+  {
+    "id": 207,
+    "hash": "04e7961d9ec79b6f",
+    "pt": "\"Eva? \\.\\.Tá me ouvindo. . . ?\" "
+  },
+  {
+    "id": 208,
+    "hash": "f25df8ca0bb6e3e0",
+    "pt": "\". . . Sim, \\.\\.chego aí num instante.\""
+  },
+  {
+    "id": 209,
+    "hash": "e4bb9f1ece9af926",
+    "pt": "Iniciar"
+  },
+  {
+    "id": 210,
+    "hash": "8a6bdb6b18da586f",
+    "pt": "Carregar"
+  },
+  {
+    "id": 211,
+    "hash": "11e36f72a8b01a5f",
+    "pt": "Escritórios"
+  },
+  {
+    "id": 212,
+    "hash": "b59e48d5a33d8974",
+    "pt": "\\ignr\\e[11]\\nm[ Dra. Winters ]"
+  },
+  {
+    "id": 213,
+    "hash": "d34296da1e64e3e3",
+    "pt": "\"Ah, \\.oiê!\" "
+  },
+  {
+    "id": 214,
+    "hash": "f1e1c20c1cef895d",
+    "pt": "\"Achei que você tinha ido pra casa.\""
+  },
+  {
+    "id": 215,
+    "hash": "d6204c50ffe3e01b",
+    "pt": "\"É, \\.eu também achei. . . \""
+  },
+  {
+    "id": 216,
+    "hash": "afec7d06515ad140",
+    "pt": "\". . . Mas enquanto eu me empanturrava feliz no"
+  },
+  {
+    "id": 217,
+    "hash": "4c34592d621a1ab0",
+    "pt": "sofá,\\.\\. a Eva ligou pedindo uma carona.\""
+  },
+  {
+    "id": 218,
+    "hash": "c462ad35858d9f6e",
+    "pt": "\"Quê? \\.\\.Mas ela já está aqui.\""
+  },
+  {
+    "id": 219,
+    "hash": "21f1023f6c23a27e",
+    "pt": "\\ignr\\e[18]\\nm[ Tommy ]"
+  },
+  {
+    "id": 220,
+    "hash": "e71bcaa3de3d2df1",
+    "pt": "\"Olá!\""
+  },
+  {
+    "id": 221,
+    "hash": "d0e104c680ab8188",
+    "pt": "\\ignr\\e[19]\\nm[ Sarah ]"
+  },
+  {
+    "id": 222,
+    "hash": "51bebf31b801559a",
+    "pt": "\"Oi, Tio Neil!\" "
+  },
+  {
+    "id": 223,
+    "hash": "e2040b9b2fea93cc",
+    "pt": "\". . . Da última vez que vocês vieram, \\."
+  },
+  {
+    "id": 224,
+    "hash": "a3175049f4649246",
+    "pt": "me chamaram de cara de cocô.\""
+  },
+  {
+    "id": 225,
+    "hash": "47c344baf75eb568",
+    "pt": "\"Foi o Tommy.\\.\\. Ele é malvado.\""
+  },
+  {
+    "id": 226,
+    "hash": "d5aa232fdcbc7ba0",
+    "pt": "\"Blé-lé-lé-lé~\""
+  },
+  {
+    "id": 227,
+    "hash": "1e245cda7617a9ce",
+    "pt": "\"Uau, \\.\\.esse garoto vai virar um lagarto.\""
+  },
+  {
+    "id": 228,
+    "hash": "645aa44a4669821d",
+    "pt": "\"Hã,\\. desculpa, Lily.\""
+  },
+  {
+    "id": 229,
+    "hash": "a5f70c4934f581d3",
+    "pt": "\\ignr\\e[16]\\nm[ Lily ]"
+  },
+  {
+    "id": 230,
+    "hash": "77db5937c1a66cc0",
+    "pt": "\"Quanto tempo, \\.Neil.\""
+  },
+  {
+    "id": 231,
+    "hash": "095f76c05c4b4ab4",
+    "pt": "\"Pois é. \\.\\.A Eva arrastou vocês direto do "
+  },
+  {
+    "id": 232,
+    "hash": "86d49fa38b6adbe8",
+    "pt": "conforto do lar de vocês, \\.né?\""
+  },
+  {
+    "id": 233,
+    "hash": "b7733774057f26dd",
+    "pt": "\"Ah, \\.é bom vir fazer uma visita. \\.\\.As crianças"
+  },
+  {
+    "id": 234,
+    "hash": "092a27832304d9b1",
+    "pt": "estavam entediadas em casa mesmo.\""
+  },
+  {
+    "id": 235,
+    "hash": "d722d1112ea05de0",
+    "pt": "\"Blá blá blá, \\.vamos conversar lá deeeentro! \\.\\."
+  },
+  {
+    "id": 236,
+    "hash": "abc4a686aceb83d2",
+    "pt": "A gente já deve estar perdendo o jantar!\""
+  },
+  {
+    "id": 237,
+    "hash": "13d4431df98842d4",
+    "pt": "\"Ah sim, \\.\\.eu devia ir dar oi.\""
+  },
+  {
+    "id": 238,
+    "hash": "805ffbe1b85b4c36",
+    "pt": "\\ignr\\e[0]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 239,
+    "hash": "ac9357dd8bddef4e",
+    "pt": "( Preciso pegar a minha maleta. . . )"
+  },
+  {
+    "id": 240,
+    "hash": "7838fa6e59c36bdc",
+    "pt": "\\ignr\\e[7]"
+  },
+  {
+    "id": 241,
+    "hash": "5aac359ef5030c61",
+    "pt": "\"Querido Diário, "
+  },
+  {
+    "id": 242,
+    "hash": "1d168acf5752c3df",
+    "pt": "Hoje, eu. . . \""
+  },
+  {
+    "id": 243,
+    "hash": "b7e30cdc3ee8c1ed",
+    "pt": "( Droga, \\.\\.de novo não! )"
+  },
+  {
+    "id": 244,
+    "hash": "ec45cbf3ee389a28",
+    "pt": "( E a porta ainda estava aberta. . . \\.\\."
+  },
+  {
+    "id": 245,
+    "hash": "805c507dfe45e089",
+    "pt": "Melhor trancar logo de uma vez. )"
+  },
+  {
+    "id": 246,
+    "hash": "faf9afb91b673507",
+    "pt": "( Cara, \\.\\.ela vive deixando isso jogado aqui. . . ) "
+  },
+  {
+    "id": 247,
+    "hash": "7a1a27ab94eb8aef",
+    "pt": "\\inc  "
+  },
+  {
+    "id": 248,
+    "hash": "df244ec1ca501548",
+    "pt": "Nem acredito como esta temporada foi corrida. Dizem "
+  },
+  {
+    "id": 249,
+    "hash": "22d7496f432aa426",
+    "pt": "que a gente se acostuma, paciente por paciente. . . "
+  },
+  {
+    "id": 250,
+    "hash": "d0d17806f5e48f13",
+    "pt": "\\incMas o peso disso nunca diminui."
+  },
+  {
+    "id": 251,
+    "hash": "feec1d8978a3c63b",
+    "pt": "Vai ser bom quando os dias esquentarem logo. "
+  },
+  {
+    "id": 252,
+    "hash": "539700dc0c2c34c2",
+    "pt": "\\incNem tenho comido legumes o bastante ultimamente; "
+  },
+  {
+    "id": 253,
+    "hash": "a2e9b3b9af795b9d",
+    "pt": "sinto falta da minha horta. Acho que vou ter que "
+  },
+  {
+    "id": 254,
+    "hash": "60fa497c442e7ef7",
+    "pt": "aguentar mais alguns desses meses agitados. "
+  },
+  {
+    "id": 255,
+    "hash": "ce0102be23eb678d",
+    "pt": "\\incEnfim, ao menos distrai a mente dessa sensação "
+  },
+  {
+    "id": 256,
+    "hash": "7e814a0b65d71aac",
+    "pt": "incômoda de que alguém anda me seguindo."
+  },
+  {
+    "id": 257,
+    "hash": "c6c2f167c1224573",
+    "pt": "\\inc"
+  },
+  {
+    "id": 258,
+    "hash": "ecbd51d36e2057bc",
+    "pt": "                -EvaR\""
+  },
+  {
+    "id": 259,
+    "hash": "e45e2989e086bfa7",
+    "pt": "( É o que torna o nosso trabalho possível. . . )"
+  },
+  {
+    "id": 260,
+    "hash": "b7df650b7dcececa",
+    "pt": "\\ignr\\e[0]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 261,
+    "hash": "4ec03a813d8e7e3e",
+    "pt": "( Tanto potencial desperdiçado de um milagre. . . )"
+  },
+  {
+    "id": 262,
+    "hash": "507d6b5ceb07b467",
+    "pt": "\\ignr\\e[20]\\t2"
+  },
+  {
+    "id": 263,
+    "hash": "18b314370d2c5b9d",
+    "pt": "\"Alô.\" "
+  },
+  {
+    "id": 264,
+    "hash": "fcdc7f5ecb7b25c3",
+    "pt": "\"Quem está falando?\" "
+  },
+  {
+    "id": 265,
+    "hash": "9ca6625ef728b8fd",
+    "pt": "\"Alô?\"\\t1"
+  },
+  {
+    "id": 266,
+    "hash": "2a138a717f7b8a54",
+    "pt": "\\ignr\\e[13]\\nm[ Dra. Eva Rosalene ]"
+  },
+  {
+    "id": 267,
+    "hash": "98adeec3930c2d22",
+    "pt": "\"Bem, \\.\\.pelo menos estão começando a ir embora.\""
+  },
+  {
+    "id": 268,
+    "hash": "26a6b3f5fc274c36",
+    "pt": "\"Acho que deixamos a limpeza pra depois da folga.\""
+  },
+  {
+    "id": 269,
+    "hash": "e69d87219af32502",
+    "pt": "\\ignr\\e[14]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 270,
+    "hash": "00430eb333a7c702",
+    "pt": "\". . . A gente devia instalar aquele coletor "
+  },
+  {
+    "id": 271,
+    "hash": "33b5bea1e2925f9a",
+    "pt": "externo de frutas.\""
+  },
+  {
+    "id": 272,
+    "hash": "0dc833690612913f",
+    "pt": "\"Resfriado na neve e sempre fresquinho, \\.ainda...\""
+  },
+  {
+    "id": 273,
+    "hash": "852c7491f3d24219",
+    "pt": "\"Aham.\""
+  },
+  {
+    "id": 274,
+    "hash": "bf391d34d52e3e87",
+    "pt": "\"Se liga:\\. É como se a gente ficasse dentro,"
+  },
+  {
+    "id": 275,
+    "hash": "a36ff9511dba9ccc",
+    "pt": "\\.\\.e a geladeira ficasse lá fora!\""
+  },
+  {
+    "id": 276,
+    "hash": "43f15f886cffdd12",
+    "pt": "\"Mente explodida?\""
+  },
+  {
+    "id": 277,
+    "hash": "e11a294250324fea",
+    "pt": "\"Claro,\\. bom trabalho.\""
+  },
+  {
+    "id": 278,
+    "hash": "6f3008135f96b320",
+    "pt": "\"Eu sabia.\""
+  },
+  {
+    "id": 279,
+    "hash": "b06f93072750b02d",
+    "pt": "\"Será que os outros vão sair mais cedo, "
+  },
+  {
+    "id": 280,
+    "hash": "7cf02b449d3df2b4",
+    "pt": "\\.\\.agora que a estrada liberou. . . \""
+  },
+  {
+    "id": 281,
+    "hash": "c96a232bebcbac53",
+    "pt": "\"Ah, \\.bem provável. \\.\\.Nem acredito que os casos "
+  },
+  {
+    "id": 282,
+    "hash": "3ddc0baf1b52fb8a",
+    "pt": "atrasaram tanto a nossa festa de Natal.\" "
+  },
+  {
+    "id": 283,
+    "hash": "966bd03915654675",
+    "pt": "\"Você também vai pra casa mais cedo?\""
+  },
+  {
+    "id": 284,
+    "hash": "82c54390af3590df",
+    "pt": "\"É, \\.\\.por que não.\" "
+  },
+  {
+    "id": 285,
+    "hash": "8c3ab54e1447887a",
+    "pt": "\"Vou passar a noite com a família da minha irmã; \\."
+  },
+  {
+    "id": 286,
+    "hash": "7118e3907a8fd40c",
+    "pt": "eles não moram longe daqui.\" "
+  },
+  {
+    "id": 287,
+    "hash": "cb876a647876fa64",
+    "pt": "\"Com o pirralhinho deles,\\.\\. né?\" "
+  },
+  {
+    "id": 288,
+    "hash": "f5c27692969ffc5b",
+    "pt": "\"Pois é, \\.o 'pirralhinho' deles ainda me deu"
+  },
+  {
+    "id": 289,
+    "hash": "3a005cc76d3fb770",
+    "pt": "um presente melhor que o seu.\""
+  },
+  {
+    "id": 290,
+    "hash": "88285bfa2491b766",
+    "pt": "\"Ei, \\.pelo menos eu \\itentei\\i dar alguma coisa"
+  },
+  {
+    "id": 291,
+    "hash": "eb07d09feac5ae9e",
+    "pt": "pra \\iminha\\i parceira.\""
+  },
+  {
+    "id": 292,
+    "hash": "d2fc5ea3483aeb83",
+    "pt": "\"Ao contrário de uma certa \\ialguém\\i.\""
+  },
+  {
+    "id": 293,
+    "hash": "e69bb23d2c48a952",
+    "pt": "\"Pense de novo.\" "
+  },
+  {
+    "id": 294,
+    "hash": "dc2f252a61938ff9",
+    "pt": "\". . . O que é isso?\" "
+  },
+  {
+    "id": 295,
+    "hash": "31aa9cde551a4abe",
+    "pt": "\"É uma máquina de som ambiente.\""
+  },
+  {
+    "id": 296,
+    "hash": "c92fd712639010ff",
+    "pt": "\"Ela alterna entre sons relaxantes de fundo,"
+  },
+  {
+    "id": 297,
+    "hash": "12865c6f636c92ac",
+    "pt": "\\.\\.como a praia,\\. ou um coro de grilos.\""
+  },
+  {
+    "id": 298,
+    "hash": "c42af0c287439fcc",
+    "pt": "\"Olha só isso.\""
+  },
+  {
+    "id": 299,
+    "hash": "d3aeef013f99674d",
+    "pt": "\"Parece algo que eu poderia fazer no celular. . .\""
+  },
+  {
+    "id": 300,
+    "hash": "ff21e25de14c4009",
+    "pt": "\"Ah é? \\.\\.Pois isso também permite gravar uma"
+  },
+  {
+    "id": 301,
+    "hash": "0bb138f823b23530",
+    "pt": "faixa personalizada sua pra ficar em loop.\" "
+  },
+  {
+    "id": 302,
+    "hash": "4232c1875b5cb662",
+    "pt": "\"É só apertar \\iREC\\i, \\.\\.e você pode fazer seu"
+  },
+  {
+    "id": 303,
+    "hash": "79371589c36d09c2",
+    "pt": "próprio som ambiente pra trabalhar.\""
+  },
+  {
+    "id": 304,
+    "hash": "35ffd572f625196a",
+    "pt": "\"De novo, \\.\\.celular. \\..\\. .\\. \""
+  },
+  {
+    "id": 305,
+    "hash": "e88f0f2c27f34534",
+    "pt": "\". . . Acho que nenhum de nós dois é "
+  },
+  {
+    "id": 306,
+    "hash": "72e5e5b145d6b17b",
+    "pt": "muito bom em dar presentes.\""
+  },
+  {
+    "id": 307,
+    "hash": "62b77435bfc12f8f",
+    "pt": "\"Ei, \\.\\.eu vou ficar com ele mesmo assim.\" "
+  },
+  {
+    "id": 308,
+    "hash": "b3957d4ee26b788d",
+    "pt": "\"Devo gravar o Rob levando bronca na faixa"
+  },
+  {
+    "id": 309,
+    "hash": "6d1269559b3ab128",
+    "pt": "personalizada pra dormir ouvindo ou algo assim.\""
+  },
+  {
+    "id": 310,
+    "hash": "1a8ace650dcd4748",
+    "pt": "\". . . Sei, \\.\\.sei.\""
+  },
+  {
+    "id": 311,
+    "hash": "bbc210795510301e",
+    "pt": "\"Enfim, \\.\\.e você? \\.\\.Tem algum plano?\""
+  },
+  {
+    "id": 312,
+    "hash": "422ca05a59cac205",
+    "pt": "\"Bem. . . \""
+  },
+  {
+    "id": 313,
+    "hash": "2997a3662748ce81",
+    "pt": "\\ignr\\e[2]"
+  },
+  {
+    "id": 314,
+    "hash": "0bc6a492b5f61834",
+    "pt": "\"Oohoho, \\.vem cá, \\.seu garanhão~\""
+  },
+  {
+    "id": 315,
+    "hash": "92f6b1c345eb5912",
+    "pt": "\"Heh heh heh~\" "
+  },
+  {
+    "id": 316,
+    "hash": "31ce6035e400393b",
+    "pt": "\\ignr\\e[16]\\nm[ Dra. Taima McMillan ]"
+  },
+  {
+    "id": 317,
+    "hash": "bc38b10777e25da8",
+    "pt": "\"É o vinho, \\.\\.ou você anda ficando mais"
+  },
+  {
+    "id": 318,
+    "hash": "da7a4e2d8114692c",
+    "pt": "bonitão a cada dia?\" "
+  },
+  {
+    "id": 319,
+    "hash": "5ca32fd2371dd92c",
+    "pt": "\\ignr\\e[17]\\nm[ Dr. Willis McMillan ]"
+  },
+  {
+    "id": 320,
+    "hash": "f5b9627ac720beb3",
+    "pt": "\"Querida, \\.\\.tô sóbrio feito uma pedra e você"
+  },
+  {
+    "id": 321,
+    "hash": "3bfb2b6b08e886d2",
+    "pt": "continua quentinha feito pão saindo do forno.\""
+  },
+  {
+    "id": 322,
+    "hash": "4e1ffd958e48186c",
+    "pt": "\". . . Quando olhei nos seus olhos agora,\\. foi como"
+  },
+  {
+    "id": 323,
+    "hash": "90b1a22022ecde99",
+    "pt": "ouvir as ondas suaves do oceano.\""
+  },
+  {
+    "id": 324,
+    "hash": "9edc3b06d799fa05",
+    "pt": "\"Ah, sua raposinha safada. . .\""
+  },
+  {
+    "id": 325,
+    "hash": "d7b2bde1d58e870e",
+    "pt": "\"Não fosse minhas costas,\\.\\. eu te pegava no colo e--"
+  },
+  {
+    "id": 326,
+    "hash": "8d1449aefcb7cb87",
+    "pt": "\"Ei.\""
+  },
+  {
+    "id": 327,
+    "hash": "34663bc3c7ec04e8",
+    "pt": "\". . . Está nevando lá fora.\" "
+  },
+  {
+    "id": 328,
+    "hash": "458f5075844f4665",
+    "pt": "\"É. . .\\.\\. está mesmo.\""
+  },
+  {
+    "id": 329,
+    "hash": "31d2c2f040878c26",
+    "pt": "\"Ok, \\.acho que já deu por hoje.\""
+  },
+  {
+    "id": 330,
+    "hash": "2e0763743a7cb35a",
+    "pt": "\"Aham.\""
+  },
+  {
+    "id": 331,
+    "hash": "324f7882492bb4e5",
+    "pt": "\"Eu já vou indo.\""
+  },
+  {
+    "id": 332,
+    "hash": "c11c2586e68d97e4",
+    "pt": "\"Faça isso.\" "
+  },
+  {
+    "id": 333,
+    "hash": "60c0b8050dda606e",
+    "pt": "\\ignr\\e[19]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 334,
+    "hash": "ed90cd9905f52f7f",
+    "pt": "\"Amanhã vai ser um baita dia de limpeza. . . "
+  },
+  {
+    "id": 335,
+    "hash": "6519e548d79420d3",
+    "pt": "\\.\\.mas pelo menos vou repor o ketchup.\""
+  },
+  {
+    "id": 336,
+    "hash": "7d59b1c19b3f62bd",
+    "pt": "\"Ah, ei, \\.\\.valeu pela máquina de "
+  },
+  {
+    "id": 337,
+    "hash": "3a113acc3db36fb4",
+    "pt": "som e essas coisas.\""
+  },
+  {
+    "id": 338,
+    "hash": "f95d8921788565dc",
+    "pt": "\"Nossa, \\.\\.não precisa agradecer tanto assim.\""
+  },
+  {
+    "id": 339,
+    "hash": "bf29ac3044c077a7",
+    "pt": "\\ignr\\e[20]\\nm[ Dr. Neil Watts ]"
+  },
+  {
+    "id": 340,
+    "hash": "51f85ab758fd6788",
+    "pt": "\"Hã? \\.\\.Nada.\""
+  },
+  {
+    "id": 341,
+    "hash": "80a971e5eb22fb50",
+    "pt": "\"Por que você se assustou tanto?\""
+  },
+  {
+    "id": 342,
+    "hash": "b0aee0b5b295ed89",
+    "pt": "\"Eu não me assustei. \\.Por que \\ivocê\\i se assustou?\""
+  },
+  {
+    "id": 343,
+    "hash": "a3cc0d53a54bf8a2",
+    "pt": "\"Quê?\""
+  },
+  {
+    "id": 344,
+    "hash": "6ba68c2e744f4586",
+    "pt": "\"Hm?\" "
+  },
+  {
+    "id": 345,
+    "hash": "00add688b62e5800",
+    "pt": "\\ignr\\e[1]\\nm[ Dra. Roxanne Winters ]"
+  },
+  {
+    "id": 346,
+    "hash": "25533c83f3185fee",
+    "pt": "\"\\iPssst,\\.\\. Neil!\\i\""
+  },
+  {
+    "id": 347,
+    "hash": "648555a959d4023d",
+    "pt": "( Já peguei minhas coisas; \\.\\.não preciso ficar aqui. )"
+  },
+  {
+    "id": 348,
+    "hash": "a41a19b5b42010b7",
+    "pt": "( Preciso achar o Neil. )"
+  },
+  {
+    "id": 349,
+    "hash": "94d6dab930969395",
+    "pt": "( Não faz sentido ir lá agora. )"
+  },
+  {
+    "id": 350,
+    "hash": "06a89ca17ee1a87f",
+    "pt": "\\ignr\\e[18]\\nm[ Dr. Willis McMillan ]"
+  },
+  {
+    "id": 351,
+    "hash": "6a84c4870b317076",
+    "pt": "\"Eva, \\.\\.sobre mais cedo. . . \""
+  },
+  {
+    "id": 352,
+    "hash": "c2e4b8a31cddc445",
+    "pt": "\"Ei, \\.não se preocupe com isso.\""
+  },
+  {
+    "id": 353,
+    "hash": "9e6ea55a561f1a04",
+    "pt": "\"Não, \\.mocinha;\\.\\. você não entende.\""
+  },
+  {
+    "id": 354,
+    "hash": "d892913041498b11",
+    "pt": "\"Veja bem, \\.\\.às vezes quando um homem "
+  },
+  {
+    "id": 355,
+    "hash": "d3c4eb49e17e8d70",
+    "pt": "ama uma mulher. . .\""
+  },
+  {
+    "id": 356,
+    "hash": "3c4594fa1193b97d",
+    "pt": "\\ignr\\e[17]\\nm[ Dra. Taima McMillan ]"
+  },
+  {
+    "id": 357,
+    "hash": "33bd7adfc83116e7",
+    "pt": "\"Ah, fica quieto,\\. bobo.\"\\w[55]"
+  },
+  {
+    "id": 358,
+    "hash": "128e8e9f17295e2f",
+    "pt": "( Minhas coisas ainda estão no escritório. . . )"
+  },
+  {
+    "id": 359,
+    "hash": "7314b23eaa62bb6e",
+    "pt": "\"Já vai indo?\" "
+  },
+  {
+    "id": 360,
+    "hash": "ef8ff85081cda006",
+    "pt": "\"Você ainda tá aqui?\" "
+  },
+  {
+    "id": 361,
+    "hash": "d4043cb0f85a1b32",
+    "pt": "\"Aham, \\.\\.e vou passar a noite aqui.\""
+  },
+  {
+    "id": 362,
+    "hash": "848a56b4f8b9a424",
+    "pt": "\"Espera,\\. quê? \\.\\.Todo mundo tá indo pra casa.\""
+  },
+  {
+    "id": 363,
+    "hash": "0bd3dbe4c5c3dd4b",
+    "pt": "\"O que posso dizer? \\.\\.É só o tipo de bom "
+  },
+  {
+    "id": 364,
+    "hash": "8b27218542bd83a2",
+    "pt": "samaritano dedicado que eu sou.\" "
+  },
+  {
+    "id": 365,
+    "hash": "b323da4b8dedfa27",
+    "pt": "\\ignr\\e[17]\\nm[ Dra. Roxanne Winters ]"
+  },
+  {
+    "id": 366,
+    "hash": "0b82422c6c778f48",
+    "pt": "\"Dá licençaaa~!!\""
+  },
+  {
+    "id": 367,
+    "hash": "7c768246ebb67e74",
+    "pt": "\\ignr\\e[18]\\nm[ Dr. Robert Lin ]"
+  },
+  {
+    "id": 368,
+    "hash": "885df4462b8350ec",
+    "pt": "\"Neil.\" "
+  },
+  {
+    "id": 369,
+    "hash": "37a94730faddaa15",
+    "pt": "\"Bob.\""
+  },
+  {
+    "id": 370,
+    "hash": "f8624a2a3fe9d42d",
+    "pt": "\"É 'Robert'.\""
+  },
+  {
+    "id": 371,
+    "hash": "552b77ce474bdd85",
+    "pt": "\"Rob.\""
+  },
+  {
+    "id": 372,
+    "hash": "a340ce1ec2859c4c",
+    "pt": "\"Enfim, \\.\\.tenha uma boa noite "
+  },
+  {
+    "id": 373,
+    "hash": "473db981f2d2b109",
+    "pt": "na casa da sua irmã.\""
+  },
+  {
+    "id": 374,
+    "hash": "8805d0053c4fd576",
+    "pt": "\". . . Você vai mesmo ficar aqui na única"
+  },
+  {
+    "id": 375,
+    "hash": "4146bc3fc6987dc2",
+    "pt": "folga que a gente teve em meses?\""
+  },
+  {
+    "id": 376,
+    "hash": "f0bb00020e80b9e4",
+    "pt": "\"Aham.\" "
+  },
+  {
+    "id": 377,
+    "hash": "4d916e479df02167",
+    "pt": "\"Essa mansão toda só pra mim? \\.\\.Com certeza!\""
+  },
+  {
+    "id": 378,
+    "hash": "c4d5b19366b673ad",
+    "pt": "\"Tudo bem, \\.então.\""
+  },
+  {
+    "id": 379,
+    "hash": "dcd8f13a1bfb82c7",
+    "pt": "\"Ei, \\.\\.se você quiser.\\. .\\. .\\. \""
+  },
+  {
+    "id": 380,
+    "hash": "2f22f1befef47183",
+    "pt": "\". . . Ah, \\.\\.deixa pra lá.\" "
+  },
+  {
+    "id": 381,
+    "hash": "6d3b14d97452e8ab",
+    "pt": "( Tenho que religar a energia no porão. . . )"
+  },
+  {
+    "id": 382,
+    "hash": "a76fe835b67f7984",
+    "pt": "( Quem. . . ? )"
+  },
+  {
+    "id": 383,
+    "hash": "0728af3b7b1b23b2",
+    "pt": "( Mas a porta estava trancada. . . )"
+  },
+  {
+    "id": 384,
+    "hash": "627e879af16609f9",
+    "pt": "\\ignr\\e[26]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 385,
+    "hash": "5407d663bdcc6b11",
+    "pt": "\"Aí está vo--\\|\\|"
+  },
+  {
+    "id": 386,
+    "hash": "8d31896893354c8f",
+    "pt": "\\ignr\\e[7]\\nm[ Sistema ]\\t2\\c[6]"
+  },
+  {
+    "id": 387,
+    "hash": "e8344520003f73ca",
+    "pt": "Energia restaurada."
+  },
+  {
+    "id": 388,
+    "hash": "417edf6402034ee3",
+    "pt": "( Talvez da próxima vez. )"
+  },
+  {
+    "id": 389,
+    "hash": "42ac892d5cdf953e",
+    "pt": "( Hoje não. )"
+  },
+  {
+    "id": 390,
+    "hash": "1c2a67ad942f3026",
+    "pt": "( Pra uma empresa de tecnologia,\\.\\. a energia"
+  },
+  {
+    "id": 391,
+    "hash": "ffe477180cb1e8f1",
+    "pt": "não é nada confiável. . . )"
+  },
+  {
+    "id": 392,
+    "hash": "f891ca4fa89a38a9",
+    "pt": "\\ignr\\e[31]\\nm[ Sistema ]\\t2\\c[6]"
+  },
+  {
+    "id": 393,
+    "hash": "ceb80f63c2e57f98",
+    "pt": "Perfil de acesso carregado: \\iDr. Neil Watts "
+  },
+  {
+    "id": 394,
+    "hash": "097a54fec46d1b12",
+    "pt": "Horário de acesso: \\i19:47"
+  },
+  {
+    "id": 395,
+    "hash": "08869644b88089e2",
+    "pt": "\"Beleza, \\.\\.vamos ligar você primeiro.\""
+  },
+  {
+    "id": 396,
+    "hash": "47d7fa74d1b89cfc",
+    "pt": "Status de energia: Carregando para reinício"
+  },
+  {
+    "id": 397,
+    "hash": "57f608e8a5a5565c",
+    "pt": "( Agora vamos ver o que houve com você.\\.\\."
+  },
+  {
+    "id": 398,
+    "hash": "a39da595109036d2",
+    "pt": "Parece até que alguém desligou manualmente. . . )"
+  },
+  {
+    "id": 399,
+    "hash": "269ff4ae0d0ce61e",
+    "pt": "Buscando registro operacional: . . . "
+  },
+  {
+    "id": 400,
+    "hash": "518d862f83b19f84",
+    "pt": "( Não entendo. . . \\.\\.Isso não pode estar certo. . . )"
+  },
+  {
+    "id": 401,
+    "hash": "84b16e2f374fd416",
+    "pt": "( Deve haver uma falha no sistema. . . )"
+  },
+  {
+    "id": 402,
+    "hash": "6aab804e7f76d000",
+    "pt": "\"Quem está aí?\" "
+  },
+  {
+    "id": 403,
+    "hash": "9e13b8842ce39853",
+    "pt": "Perfil de acesso carregado: \\iDra. Eva Rosalene"
+  },
+  {
+    "id": 404,
+    "hash": "8a52fd744b84efa7",
+    "pt": "( Não há por que mexer na energia. )"
+  },
+  {
+    "id": 405,
+    "hash": "ef625a5e53feaed6",
+    "pt": "\\c[6]Hora: \\i19:39\\i: "
+  },
+  {
+    "id": 406,
+    "hash": "ea14208f672bc1f6",
+    "pt": "Desligamento de emergência por: \\iDr. Neil Watts\\i"
+  },
+  {
+    "id": 407,
+    "hash": "c735c9078b496ace",
+    "pt": "\\inc \\c[6]"
+  },
+  {
+    "id": 408,
+    "hash": "dd6345682c608825",
+    "pt": "Hora: \\i19:47\\i: "
+  },
+  {
+    "id": 409,
+    "hash": "9b8320438d65293b",
+    "pt": "Reinício manual por: \\iDr. Neil Watts\\i"
+  },
+  {
+    "id": 410,
+    "hash": "cccbada6c19f424f",
+    "pt": "( Estranho; \\.\\.por que ele desligou e "
+  },
+  {
+    "id": 411,
+    "hash": "46a3236162ba9900",
+    "pt": "religou tudo ele mesmo? )"
+  },
+  {
+    "id": 412,
+    "hash": "0b547acded89fcee",
+    "pt": "Configurações de Energia"
+  },
+  {
+    "id": 413,
+    "hash": "bc425098f83bd0fe",
+    "pt": "Registro Operacional"
+  },
+  {
+    "id": 414,
+    "hash": "ad089ce8e487ca5d",
+    "pt": "\\ignr\\e[2]\\nm[ Traci ]\\t2"
+  },
+  {
+    "id": 415,
+    "hash": "2b183839561e64f0",
+    "pt": "\"Eva?\" "
+  },
+  {
+    "id": 416,
+    "hash": "1459a19df8227574",
+    "pt": "\\ignr\\e[1]\\nm[ Dra. Rosalene ]\\t1"
+  },
+  {
+    "id": 417,
+    "hash": "137602eb706684e1",
+    "pt": "\"Oi, mana, \\.\\.já estou indo pra aí.\""
+  },
+  {
+    "id": 418,
+    "hash": "df7fa766681549c7",
+    "pt": "\\ignr\\e[12]\\t2"
+  },
+  {
+    "id": 419,
+    "hash": "8fa870f1c9e4eded",
+    "pt": "\"Quem está ligando?\" "
+  },
+  {
+    "id": 420,
+    "hash": "08c3bfc404d0bab2",
+    "pt": "\"Quem está falando?\""
+  },
+  {
+    "id": 421,
+    "hash": "27279e57fbfb91c5",
+    "pt": "\". . . Filho?\" "
+  },
+  {
+    "id": 422,
+    "hash": "a6a7a11f1f506842",
+    "pt": "\"É você, \\.\\.Neil. . . ?\"\\t1"
+  },
+  {
+    "id": 423,
+    "hash": "c011b7f0bdca4b13",
+    "pt": "\\ignr\\e[24]\\nm[ Dra. Rosalene ]\\t1"
+  },
+  {
+    "id": 424,
+    "hash": "02431e024984689a",
+    "pt": "\"Por que você não fala com eles?\" "
+  },
+  {
+    "id": 425,
+    "hash": "65479f4be50abad7",
+    "pt": "\"Foi alguma coisa que eles fizeram?\" "
+  },
+  {
+    "id": 426,
+    "hash": "54016328bfa94807",
+    "pt": "\\ignr\\e[6]\\nm[ Dr. Watts ]\\t1"
+  },
+  {
+    "id": 427,
+    "hash": "ce38a2a6086c24a9",
+    "pt": "\"Não. \\.\\.Não são eles.\" "
+  },
+  {
+    "id": 428,
+    "hash": "326cf2f99d3633e1",
+    "pt": "\\ignr\\e[24]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 429,
+    "hash": "f8b07ca82a7056e5",
+    "pt": "\"Então por qu--\\w[10]"
+  },
+  {
+    "id": 430,
+    "hash": "8acfbd32dcb25d78",
+    "pt": "\\ignr\\e[6]\\nm[ Dr. Watts ]"
+  },
+  {
+    "id": 431,
+    "hash": "9d8f778c48c77024",
+    "pt": "\"Por que você voltou?\" "
+  },
+  {
+    "id": 432,
+    "hash": "6bc2e9bb8872de81",
+    "pt": "\"Eu já te disse. \\.\\.Foi ideia da minha irmã.\""
+  },
+  {
+    "id": 433,
+    "hash": "97d60cf311bddb40",
+    "pt": "\"Você podia ter impedido ela.\" "
+  },
+  {
+    "id": 434,
+    "hash": "3283f8da2cb0650c",
+    "pt": "\"Olha, \\.\\.obrigado por voltar e trazer "
+  },
+  {
+    "id": 435,
+    "hash": "7f0253e4e6199b90",
+    "pt": "o pessoal todo e tal. . . \""
+  },
+  {
+    "id": 436,
+    "hash": "3003a7a606b6ed84",
+    "pt": "\"Mas só. . . \\.\\.não faça algo assim "
+  },
+  {
+    "id": 437,
+    "hash": "7dd8e6ce71cef7d5",
+    "pt": "de novo.\""
+  },
+  {
+    "id": 438,
+    "hash": "0c177f5dcf627a78",
+    "pt": "\"Fazer o \\iquê?\\i\" "
+  },
+  {
+    "id": 439,
+    "hash": "fc32a9a302fdab5e",
+    "pt": "\"Aonde você vai?\" "
+  },
+  {
+    "id": 440,
+    "hash": "4f741781608a5914",
+    "pt": "\"Pra casa. \\.\\.Tenho coisas pra trabalhar.\""
+  },
+  {
+    "id": 441,
+    "hash": "2e2dd85a61767a0f",
+    "pt": "\"Que diabos deu em você?\""
+  },
+  {
+    "id": 442,
+    "hash": "3c2976f4ad79cbeb",
+    "pt": "\"Não sei o que está acontecendo aí, \\.\\."
+  },
+  {
+    "id": 443,
+    "hash": "31c0fb9d7c66f2ec",
+    "pt": "mas pelo amor do abacaxi, \\.\\.relaxa.\""
+  },
+  {
+    "id": 444,
+    "hash": "a9f52e3d54288af3",
+    "pt": "\"Essas pessoas vieram até aqui só pra"
+  },
+  {
+    "id": 445,
+    "hash": "6eb54372641a8aeb",
+    "pt": "passar a noite com você.\""
+  },
+  {
+    "id": 446,
+    "hash": "7b8f5b4c95752eaf",
+    "pt": "\"Quando foi a última vez que você sequer "
+  },
+  {
+    "id": 447,
+    "hash": "7511de053017bd17",
+    "pt": "jantou com outras pessoas?\""
+  },
+  {
+    "id": 448,
+    "hash": "64e69d0d9eb3249e",
+    "pt": "\"Minha irmã trouxe a família pra te fazer "
+  },
+  {
+    "id": 449,
+    "hash": "e75c0cc57244b9b4",
+    "pt": "companhia; \\.\\.até a Lily e as crianças vieram.\""
+  },
+  {
+    "id": 450,
+    "hash": "023babe7974d12d0",
+    "pt": "\"Você ainda lembra delas, \\.né? \\.\\.Você até"
+  },
+  {
+    "id": 451,
+    "hash": "cca755e195759548",
+    "pt": "fez aquele joguinho bobo baseado no caso.\""
+  },
+  {
+    "id": 452,
+    "hash": "1ce6a26db9c57c35",
+    "pt": "\"O que você vai fazer quando for pra casa?"
+  },
+  {
+    "id": 453,
+    "hash": "110720042dd38cb8",
+    "pt": "\\.\\.Comer uma pizza congelada sozinho?\""
+  },
+  {
+    "id": 454,
+    "hash": "9e33e94696578f92",
+    "pt": "\"Só se dá uma folga hoje à noite,\\. poxa.\""
+  },
+  {
+    "id": 455,
+    "hash": "725f8a2270945619",
+    "pt": "\"Enfim. . . \\.\\.Não vou ficar aqui parada "
+  },
+  {
+    "id": 456,
+    "hash": "29a5583f14788392",
+    "pt": "no frio jogando palavras fora com você.\""
+  },
+  {
+    "id": 457,
+    "hash": "eb96651092a3aa37",
+    "pt": "\"Faça o que quiser; \\.\\.eu vou entrar.\""
+  },
+  {
+    "id": 458,
+    "hash": "3667f89dcb3807a2",
+    "pt": "\"Só saiba que tem uma cadeira lá em cima pra você,"
+  },
+  {
+    "id": 459,
+    "hash": "3b004cba6745850a",
+    "pt": "\\.\\.quer você venha ou não.\""
+  },
+  {
+    "id": 460,
+    "hash": "e155ab44fe8d8b88",
+    "pt": "\"O Jamie tá crescendo rápido demais. \\.\\."
+  },
+  {
+    "id": 461,
+    "hash": "9af6aeeb147d6068",
+    "pt": "Às vezes sinto que não consigo acompanhar.\""
+  },
+  {
+    "id": 462,
+    "hash": "a55c4e955dffd452",
+    "pt": "\"Vocês têm alguma regra sobre trazer "
+  },
+  {
+    "id": 463,
+    "hash": "a52ea852d3d794f2",
+    "pt": "visitas, \\.Eva?\""
+  },
+  {
+    "id": 464,
+    "hash": "acda8fd6852d82a2",
+    "pt": "\"Tecnicamente, \\.sim. . . \\.\\.Mas contanto que fiquem "
+  },
+  {
+    "id": 465,
+    "hash": "ebc789c53da992a4",
+    "pt": "só pela recepção ou sala de estar, \\.ninguém liga.\""
+  },
+  {
+    "id": 466,
+    "hash": "1243a849851b2937",
+    "pt": "\"Engraçado, \\.\\.trabalho em empresa e temos câmeras "
+  },
+  {
+    "id": 467,
+    "hash": "47fdcec0120d0608",
+    "pt": "por toda parte. \\.Aqui parecia bem mais sigiloso.\""
+  },
+  {
+    "id": 468,
+    "hash": "af9b1559859ec2e5",
+    "pt": "\"Bem, \\.é. . . \\.\\.mas não é como se guardássemos "
+  },
+  {
+    "id": 469,
+    "hash": "45f7fd63db379edc",
+    "pt": "memórias das pessoas em discos por aí.\""
+  },
+  {
+    "id": 470,
+    "hash": "eba0dcb26091bae8",
+    "pt": "\"Ei, Jamie! \\.\\.Que história é essa de bichinho de"
+  },
+  {
+    "id": 471,
+    "hash": "796a568f99afa945",
+    "pt": "pelúcia?! \\.\\.Não amolece pra mim,\\. filho!\""
+  },
+  {
+    "id": 472,
+    "hash": "e30356bf02825718",
+    "pt": "\"Relaxa, \\.pai. \\.\\.É só o Platplat.\""
+  },
+  {
+    "id": 473,
+    "hash": "b124f1ac2ef485c7",
+    "pt": "\"O que \\ié\\i isso?? \\.\\.Um castor?\""
+  },
+  {
+    "id": 474,
+    "hash": "620006b3b92a3803",
+    "pt": "\\ignr\\e[10]\\nm[ Sarah ]"
+  },
+  {
+    "id": 475,
+    "hash": "bef7f7a7bf8ed0e9",
+    "pt": "\"É o Platplat!\" "
+  },
+  {
+    "id": 476,
+    "hash": "bf1b67c931fffea0",
+    "pt": "\"Não é meu, \\.mas a mãe disse que agora eu cuido dele.\""
+  },
+  {
+    "id": 477,
+    "hash": "17d536f4cb63cc92",
+    "pt": "\"Eu protejo ele de todo o mal!\""
+  },
+  {
+    "id": 478,
+    "hash": "0ce47a8d668043f0",
+    "pt": "\"Posso ver?\""
+  },
+  {
+    "id": 479,
+    "hash": "5095d65c4f5016ae",
+    "pt": "\"Você é do mal?\""
+  },
+  {
+    "id": 480,
+    "hash": "585b9f406b1f77cc",
+    "pt": "\"Na verdade não.\""
+  },
+  {
+    "id": 481,
+    "hash": "1b4bb6a8fe2a698d",
+    "pt": "\"Hmmm. . . \\.\\.Tá bom! \\.\\."
+  },
+  {
+    "id": 482,
+    "hash": "950e71facb716b9f",
+    "pt": "Você pode ficar com o Platplat por 5 minutos.\""
+  },
+  {
+    "id": 483,
+    "hash": "49712898c5b8635f",
+    "pt": "\"Eba, \\.o Platplat gostou de você!\" "
+  },
+  {
+    "id": 484,
+    "hash": "1ceaeeaf5c35585f",
+    "pt": "\"Como você sabe?\""
+  },
+  {
+    "id": 485,
+    "hash": "f9880d9f51570d26",
+    "pt": "\"Porque ele não tá tentando fugir, \\.dã!\""
+  },
+  {
+    "id": 486,
+    "hash": "1255586b6f25772f",
+    "pt": "\"Você devia aparecer mais lá em casa "
+  },
+  {
+    "id": 487,
+    "hash": "41681959413625ca",
+    "pt": "quando a temporada acalmar, \\.Eva.\""
+  },
+  {
+    "id": 488,
+    "hash": "ecf19208aaec1a58",
+    "pt": "\"Ei, \\.como o Jamie anda indo na escola?\""
+  },
+  {
+    "id": 489,
+    "hash": "4a3b8a9685e18f69",
+    "pt": "\"Aquele danado tá indo bem. \\.\\.Diz que quer fazer "
+  },
+  {
+    "id": 490,
+    "hash": "2d42ec1caad2f0e6",
+    "pt": "o que você faz quando crescer, \\.na verdade. . . \""
+  },
+  {
+    "id": 491,
+    "hash": "3064ec55f2b08229",
+    "pt": "\". . . Mas eu não vou deixar de jeito nenhum! \\.\\."
+  },
+  {
+    "id": 492,
+    "hash": "0f12279740d3d45b",
+    "pt": "Um agente funerário já basta nessa família.\""
+  },
+  {
+    "id": 493,
+    "hash": "451d02543aaa009d",
+    "pt": "\"Na verdade. . . \\.\\.eu diria que o que fazemos"
+  },
+  {
+    "id": 494,
+    "hash": "312473b8f806e4a2",
+    "pt": "é mais sobre vida do que morte.\""
+  },
+  {
+    "id": 495,
+    "hash": "347f2032c6c25185",
+    "pt": "\"Já se sente melhor?\" "
+  },
+  {
+    "id": 496,
+    "hash": "c780c449fc6aadc6",
+    "pt": "\"Vou sobreviver.\""
+  },
+  {
+    "id": 497,
+    "hash": "c3d82f12c74306f7",
+    "pt": "\"Sabe, \\.Eva querida, \\.você precisa aparecer mais."
+  },
+  {
+    "id": 498,
+    "hash": "7c7219debc12bbe3",
+    "pt": "\\.\\.Quase nunca te vejo mais!\" "
+  },
+  {
+    "id": 499,
+    "hash": "07d99a2e43456205",
+    "pt": "\"Bem, \\.o inverno costuma ser nossa época corrida. . ."
+  },
+  {
+    "id": 500,
+    "hash": "52d710b501f231d6",
+    "pt": "\\.\\.Tomara que tenhamos mais folgas logo."
+  },
+  {
+    "id": 501,
+    "hash": "0c3894ba2ee195dd",
+    "pt": "\"Não trabalhe demais, \\.tá? \\.\\.Você sabe "
+  },
+  {
+    "id": 502,
+    "hash": "a52c7bcd39fab211",
+    "pt": "que estou sempre aqui se precisar.\""
+  },
+  {
+    "id": 503,
+    "hash": "83d2ecde1566e87d",
+    "pt": "\\ignr\\e[7]\\nm[ Lily ]"
+  },
+  {
+    "id": 504,
+    "hash": "c258759bb144d30e",
+    "pt": "\"Vocês dois deviam vir visitar mais. \\.\\."
+  },
+  {
+    "id": 505,
+    "hash": "b2c6cd4c3adbf5ee",
+    "pt": "As crianças também iam adorar.\""
+  },
+  {
+    "id": 506,
+    "hash": "4029a8b34ab48741",
+    "pt": "\"Obrigada por nos receber, \\.\\.Eva.\" "
+  },
+  {
+    "id": 507,
+    "hash": "43102f011c8a21c8",
+    "pt": "\"Ei, \\.só espero não ter interrompido nada.\""
+  },
+  {
+    "id": 508,
+    "hash": "8642bc2554e975cb",
+    "pt": "\"De jeito nenhum. . . \\.\\.É bom tirar esses"
+  },
+  {
+    "id": 509,
+    "hash": "7bddc816f68f44ff",
+    "pt": "dois pestinhas de casa.\""
+  },
+  {
+    "id": 510,
+    "hash": "de72eb1cc48e364d",
+    "pt": "\"A casa do Johnny tem uma vista linda, \\.mas é "
+  },
+  {
+    "id": 511,
+    "hash": "c9adae8360044670",
+    "pt": "meio isolada pras crianças ficarem lá.\""
+  },
+  {
+    "id": 512,
+    "hash": "1b26ad03f70e562b",
+    "pt": "\"Eles brincam bem lá fora, \\.\\.mas eu vivo com "
+  },
+  {
+    "id": 513,
+    "hash": "8d403446312e4be5",
+    "pt": "medo de tropeçarem e rolarem penhasco abaixo.\""
+  },
+  {
+    "id": 514,
+    "hash": "dc017a29c603d84d",
+    "pt": "\"É, \\.isso seria. . . \\.\\.pouco ideal.\" "
+  },
+  {
+    "id": 515,
+    "hash": "62b65ce2516adacf",
+    "pt": "\\ignr\\e[8]\\nm[ Tommy ]"
+  },
+  {
+    "id": 516,
+    "hash": "341870b59b108ebb",
+    "pt": "\"Ei, \\.\\.você é uma doutora \\ide verdade\\i?\""
+  },
+  {
+    "id": 517,
+    "hash": "756b7689fee30400",
+    "pt": "\"Como assim?\" "
+  },
+  {
+    "id": 518,
+    "hash": "62346bc592bee8b0",
+    "pt": "\"Tipo, \\.\\.você faz cirurgias e essas coisas?\""
+  },
+  {
+    "id": 519,
+    "hash": "23909ff9720c0d7f",
+    "pt": "\"Não?\""
+  },
+  {
+    "id": 520,
+    "hash": "80ac299ca3c4bd60",
+    "pt": "\"Então você não é doutora de verdade!\" "
+  },
+  {
+    "id": 521,
+    "hash": "075717d857c3a5b4",
+    "pt": "\". . . Você ouve Dr. Dre?\""
+  },
+  {
+    "id": 522,
+    "hash": "170cdb68160e5f25",
+    "pt": "\"Nem eu. \\.\\.Mas o Neil diz que o \\iDre\\i não é médico"
+  },
+  {
+    "id": 523,
+    "hash": "0adfcfa57fa90c13",
+    "pt": "de verdade e ainda tem moral. \\.\\.Então baixa a bola.\""
+  },
+  {
+    "id": 524,
+    "hash": "27e8757f81a07589",
+    "pt": "\"Ouvi dizer que o Dre tem 3 metros e cospe "
+  },
+  {
+    "id": 525,
+    "hash": "8ddf623c6d082147",
+    "pt": "fogo pelas narinas!\" "
+  },
+  {
+    "id": 526,
+    "hash": "e012041f22f57475",
+    "pt": "\"Você literalmente \\iacabou\\i de ouvir falar dele. . .\""
+  },
+  {
+    "id": 527,
+    "hash": "1e46bba6b718325f",
+    "pt": "\"Quando eu crescer, \\.\\.quero ser igual ao Dr. Dre!\" "
+  },
+  {
+    "id": 528,
+    "hash": "ee82419144f438d5",
+    "pt": "\"Hã. . . \\.\\.você não aprendeu isso comigo.\" "
+  },
+  {
+    "id": 529,
+    "hash": "8dadb9d672f69b35",
+    "pt": "\\ignr\\e[15]\\nm[ Dra. Winters ]"
+  },
+  {
+    "id": 530,
+    "hash": "2cf2301262ebff26",
+    "pt": "\"Dois baldes gigantes de sorvete tamanho"
+  },
+  {
+    "id": 531,
+    "hash": "634a48a3a1d3f335",
+    "pt": "lixeira reciclável. \\.\\.Sem miséria!\""
+  },
+  {
+    "id": 532,
+    "hash": "5e33c730dda81c3f",
+    "pt": "\"Ei, \\.\\.valeu por ajudar trazendo a "
+  },
+  {
+    "id": 533,
+    "hash": "c8d9b757197b45f2",
+    "pt": "Lily e as crianças pra cá.\""
+  },
+  {
+    "id": 534,
+    "hash": "00c4f633e520bb04",
+    "pt": "\"Tranquilo, \\.\\.contanto que você cumpra "
+  },
+  {
+    "id": 535,
+    "hash": "cd4eb0795ecd17ab",
+    "pt": "a sua parte do acordo!\""
+  },
+  {
+    "id": 536,
+    "hash": "ae5b3546d6b47061",
+    "pt": "\"Há, \\.\\.tá bom, \\.eu sei.\" "
+  },
+  {
+    "id": 537,
+    "hash": "743cddd68355bb6d",
+    "pt": "\"É sério. \\.\\.Dois baldes de sorvete, "
+  },
+  {
+    "id": 538,
+    "hash": "97f35b31dcdf5c5d",
+    "pt": "\\.sem miséria.\""
+  },
+  {
+    "id": 539,
+    "hash": "e1d5d43860b1caa1",
+    "pt": "\"Tá, Roxxie, \\.eu vou comprar.\" "
+  },
+  {
+    "id": 540,
+    "hash": "1b0d986187745695",
+    "pt": "\"Tipo, \\.estamos falando de tamanho Gigante,\\."
+  },
+  {
+    "id": 541,
+    "hash": "45179b5fbe1e8a67",
+    "pt": "com G maiúsculo.\""
+  },
+  {
+    "id": 542,
+    "hash": "7a65f16507581725",
+    "pt": "\"E quando digo baldes, quero dizer BALDES!\""
+  },
+  {
+    "id": 543,
+    "hash": "c7fae6ad65c245ad",
+    "pt": "\"Tipo, \\.quero usar eles como lixeiras "
+  },
+  {
+    "id": 544,
+    "hash": "3f1b68bf07a1463f",
+    "pt": "recicláveis quando eu terminar.\""
+  },
+  {
+    "id": 545,
+    "hash": "f9053543de85e9b4",
+    "pt": "\"Tá, \\.eu vou. . . \\.\\.\\iOnde\\i você faz \\icompras\\i?!\""
+  },
+  {
+    "id": 546,
+    "hash": "437934023b4a8261",
+    "pt": "\"Ei, \\.alguém viu o Neil?\" "
+  },
+  {
+    "id": 547,
+    "hash": "d77d6f4dd999a01e",
+    "pt": "\"Nós topamos com ele no corredor, \\.\\.mas "
+  },
+  {
+    "id": 548,
+    "hash": "51a42091e9ecab91",
+    "pt": "ele não voltou com a gente.\""
+  },
+  {
+    "id": 549,
+    "hash": "733c6a430ea39261",
+    "pt": "\"Parece que ele desceu de novo por algum motivo.\""
+  },
+  {
+    "id": 550,
+    "hash": "8a331fdde7032f33",
+    "pt": "\""
+  },
+  {
+    "id": 551,
+    "hash": "79c97e6d40361642",
+    "pt": "\". . . E então?\" "
+  },
+  {
+    "id": 552,
+    "hash": "16a80c6db55410a8",
+    "pt": "\\ignr\\e[9]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 553,
+    "hash": "138a1e6ba086fb1b",
+    "pt": "\"E então o quê?\" "
+  },
+  {
+    "id": 554,
+    "hash": "df677150fd578bcb",
+    "pt": "\"Não foi tão ruim assim, \\.né?\\.\\."
+  },
+  {
+    "id": 555,
+    "hash": "5474e27c7fffeced",
+    "pt": "Todo mundo se divertiu?\""
+  },
+  {
+    "id": 556,
+    "hash": "e53f172842c7505f",
+    "pt": "\"É. . . \\.\\.Acho que sim.\" "
+  },
+  {
+    "id": 557,
+    "hash": "a5d70b4c62098319",
+    "pt": "\"Ei, \\.vocês podem me dar uma carona?"
+  },
+  {
+    "id": 558,
+    "hash": "f14d0425fa806d13",
+    "pt": "\\|\\.\\.O Neil disse que preci\\w[1]"
+  },
+  {
+    "id": 559,
+    "hash": "712d93f58268d761",
+    "pt": "\\.\\.O Neil disse que precisa do carro da empresa hoje.\""
+  },
+  {
+    "id": 560,
+    "hash": "43f6ac9f1142faf5",
+    "pt": "\"Claro,\\. querida. \\.\\.Vamos te levar pra casa.\""
+  },
+  {
+    "id": 561,
+    "hash": "380825c3be91656a",
+    "pt": "\". \\..\\. .\\. Uau, \\.\\.nem acredito que fiquei em coma por "
+  },
+  {
+    "id": 562,
+    "hash": "6d114120924c4be9",
+    "pt": "dois meses sonhando com aquela porcaria.\" "
+  },
+  {
+    "id": 563,
+    "hash": "0db335390490f405",
+    "pt": "\\ignr\\e[aa]\\nm[ Dra. Rosalene ]"
+  },
+  {
+    "id": 564,
+    "hash": "305c42f0937caa06",
+    "pt": "\\ignr\\e[aa]\\nm[ Dr. Watts ]"
+  },
+  {
+    "id": 565,
+    "hash": "aefb3272c2d39a25",
+    "pt": "\\ignr\\e[aa]\\nm[ John ]"
+  },
+  {
+    "id": 566,
+    "hash": "a2ad72bfab2b156f",
+    "pt": "\\ignr\\e[aa]\\nm[ River ]"
+  }
+]
